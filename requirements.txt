@@ -1,0 +1,8 @@
+# Runtime dependencies for image-diff-pipeline.py
+#
+# This file is a "pipe" pipeline for the Open WebUI Pipelines framework
+# (https://github.com/open-webui/pipelines). The framework host already
+# provides `schemas` and `pydantic`; they are pinned here as well so the
+# pipeline can be linted / run standalone.
+requests>=2.28
+pydantic>=2.0
